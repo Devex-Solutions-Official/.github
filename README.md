@@ -1,12 +1,12 @@
 <div align="center">
-  <h1>🚀 Welcome to [Organization Name]</h1>
+  <h1>🚀 Welcome to Devex Solutions</h1>
   <p><strong>Building Scalable Full-Stack Web Applications, E-Commerce Platforms & Intelligent Automation Systems</strong></p>
 
   <p>
-    <a href="[https://your-website.com](https://your-website.com)" target="_blank">
+    <a href="https://devexsolutions.com" target="_blank">
       <img src="https://img.shields.io/badge/Website-Visit_Us-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
     </a>
-    <a href="mailto:contact@yourdomain.com">
+    <a href="mailto:devexsolutionsofficials@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact_Us-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
     <a href="[https://linkedin.com/company/your-org](https://linkedin.com/company/your-org)" target="_blank">
@@ -72,9 +72,9 @@ We are a dedicated software engineering team focused on transforming business re
 
 ### 🤝 Work With Us
 Looking to build a custom web application, automate your business workflow, or collaborate on an open-source project?
-- 🌐 **Website:** [your-website.com](https://your-website.com)
-- 📩 **Email:** contact@yourdomain.com
+- 🌐 **Website:** https://devexsolutions.com
+- 📩 **Email:** devexsolutionsofficials.com
 
 <div align="center">
-  <sub>Built with ❤️ by <strong>[Organization Name]</strong></sub>
+  <sub>Built with ❤️ by <strong>Devex Solutions</strong></sub>
 </div>
